@@ -16,8 +16,8 @@ copy `MyDrive/leafid/reports/<run>/` to `reports/<run>/` in a PR, and add the ro
 - [x] `clip_zeroshot`, `clip_zeroshot_L14`: Akshayan
 - [x] `enhanced_cnn`: Allan, results in [`reports/enhanced_cnn/`](reports/enhanced_cnn/)
 - [x] `res_cnn`: Allan, results in [`reports/res_cnn/`](reports/res_cnn/)
-- [ ] `resnet50_probe` (~30 min): ?
-- [ ] `resnet50_labonly` (~40 min): lab → field domain shift: ?
+- [x] `resnet50_probe`: Amaan, results in [`reports/resnet50_probe/`](reports/resnet50_probe/)
+- [x] `resnet50_labonly`: Amaan, results in [`reports/resnet50_labonly/`](reports/resnet50_labonly/)
 - [ ] Own Ontario leaf photos through the app (last row of the results table; note species, confidence, right or
       wrong): Akshayan
 - [ ] Optional: `resnet50_scratch` (same architecture, random weights) isolates the effect of pretraining; the

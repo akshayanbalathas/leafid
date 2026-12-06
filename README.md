@@ -105,9 +105,9 @@ pressed specimen never cross splits). Test accuracy is reported separately for l
 | `simple_cnn` | small CNN from scratch | 1.0M | 81.6% | 72.1% | 93.8% |
 | `enhanced_cnn` | deeper CNN from scratch | 9.5M | 92.7% | 86.2% | 99.0% |
 | `res_cnn` | + residual connections (ResNet-18 layout) | 11.3M | 91.2% | 84.4% | 98.0% |
-| `resnet50_probe` | pretrained features, head only | 23.9M (0.4M trained) | | | |
+| `resnet50_probe` | pretrained features, head only | 23.9M (0.4M trained) | 72.1% | 60.5% | 89.2% |
 | `resnet50_full` | full two-stage fine-tune | 23.9M | **96.9%** | **97.1%** | **99.7%** |
-| `resnet50_labonly` | trained on lab only → domain shift | 23.9M | | | |
+| `resnet50_labonly` | trained on lab only → domain shift | 23.9M | 97.0% | 15.3% | 34.8% |
 | own Ontario photos | real-world check | | | | |
 
 All numbers are on the held-out **test** split of split v2 (3,221 lab / 1,056 field images, duplicates removed,
@@ -130,6 +130,16 @@ whole image + text model.
   probably add a few points. We kept 30 epochs for each so they all get the same training budget.
 - `resnet50_full`: 15 epochs (3 frozen at ~175 s, 12 unfrozen at ~200 s), best at epoch 11. Unfreezing the backbone
   at epoch 4 lifts field validation accuracy from ~50% to ~85% in one epoch.
+- `resnet50_probe`: 10 epochs (~182 s each) with the backbone frozen throughout (only the 0.4M-weight head trains),
+  best at epoch 9. Reaches 60.5% on field photos, below every scratch CNN; validation accuracy was still creeping up,
+  so a few more epochs would add a little, but not close the gap. ImageNet features alone
+  aren't enough to separate 185 similar leaves: fine-tuning the backbone lifts field top-1 from 60.5% to 97.1%.
+- `resnet50_labonly`: same schedule as `resnet50_full` (3 frozen + 12 unfrozen epochs) but trained on lab photos
+  only (3 frozen at ~144 s, 12 unfrozen at ~155 s), best at epoch 15. It matches the full model on lab photos (97.0%
+  vs 96.9%) but drops to 15.3% on field photos, an 81.7-point gap, and field validation accuracy stays at 15–16%
+  from epoch 7 on. Lab photos are pressed leaves on plain
+  backgrounds, so the model never learns to cope with clutter and lighting: training on field photos, not
+  pretraining alone, is what closes the lab → field gap.
 - **Transfer learning wins by 25 points over the baseline CNN on field photos**, in half the epochs. The pretrained model also closes
   the lab → field gap (lab 96.9% vs field 97.1%), while the baseline CNN loses 9.5 points on real photos. Caveat:
   the four species that lost all their field photos (below) are absent from the field test set.

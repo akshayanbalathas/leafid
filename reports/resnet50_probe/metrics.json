@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/content/drive/MyDrive/leafid/checkpoints/resnet50_probe.pt",
+  "model": "resnet50",
+  "split": "test",
+  "split_version": "8e5ce9ca",
+  "lab": {
+    "n": 3221,
+    "top1": 0.7205836696678051,
+    "top5": 0.9379074821484011
+  },
+  "field": {
+    "n": 1056,
+    "top1": 0.6051136363636364,
+    "top5": 0.8920454545454546
+  }
+}
