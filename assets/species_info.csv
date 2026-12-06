@@ -1,97 +1,97 @@
 species,common_name,ontario_status,notes,verified,to_check
-abies_concolor,White fir,non-native,Flat blue-green needles 4-7 cm long that curve upward; native to western North America.,no,
-abies_nordmanniana,Nordmann fir,non-native,"Glossy dark green flat needles with two white bands underneath and a notched tip; from the Caucasus, grown as a Christmas tree.",no,
-acer_campestre,Hedge maple,non-native,Small leaf with 3-5 rounded lobes and smooth edges; milky sap in the leaf stalk. European ornamental.,no,
-acer_ginnala,Amur maple,invasive,Small three-lobed leaf with a long middle lobe and double-toothed edges; turns bright red in fall. Asian ornamental that spreads into natural areas.,first-pass,Invasive on Thames River CA and Credit Valley CA invasive tree lists
-acer_griseum,Paperbark maple,non-native,Compound leaf with 3 leaflets; known for peeling cinnamon-coloured bark. Chinese ornamental.,no,
-acer_negundo,Manitoba maple (box elder),native,Compound leaf with 3-5 irregularly toothed leaflets; the only Ontario maple with compound leaves.,no,
-acer_palmatum,Japanese maple,non-native,Small leaf deeply cut into 5-9 pointed lobes like an open hand. Japanese ornamental.,no,
-acer_pensylvanicum,Striped maple,native,"Large three-lobed leaf with fine double teeth, shaped like a goose foot; green-and-white striped bark. Understory tree of northern forests.",no,
-acer_platanoides,Norway maple,invasive,Broad five-lobed leaf with a few pointed teeth; milky sap oozes from a snapped leaf stalk (sugar maple's sap is clear).,no,
-acer_pseudoplatanus,Sycamore maple,non-native,Large thick five-lobed leaf with coarse round teeth and a pale underside. European tree.,no,
-acer_rubrum,Red maple,native,Three-lobed leaf with toothed margins and V-shaped sinuses; pale underside and often a reddish leaf stalk.,no,
-acer_saccharinum,Silver maple,native,Deeply cut five-lobed leaf with sharp teeth; silvery-white underside.,no,
-acer_saccharum,Sugar maple,native,Five-lobed leaf with smooth U-shaped sinuses and few teeth; clear sap from a snapped leaf stalk.,no,
-aesculus_flava,Yellow buckeye,non-native,Palmately compound leaf with 5 finely toothed leaflets on short stalks; native to the Appalachians.,no,
-aesculus_glabra,Ohio buckeye,non-native,Palmately compound leaf with 5 narrow leaflets; crushed leaves smell unpleasant. Native to the US Midwest; planted in Ontario.,no,
-aesculus_hippocastamon,Horse chestnut,non-native,"Large palmately compound leaf with 5-7 broad, stalkless leaflets widest near the tip. European street tree.",no,
-aesculus_pavi,Red buckeye,non-native,Palmately compound leaf with 5 glossy leaflets; red tubular flowers. Native to the southeastern US.,no,
-ailanthus_altissima,Tree-of-heaven,invasive,"Very long compound leaf with 11-25 leaflets, each with 1-2 glandular teeth near the base; crushed leaves smell rank.",no,
-albizia_julibrissin,Silk tree (mimosa),non-native,"Feathery twice-compound leaf with tiny leaflets; pink pom-pom flowers. Asian ornamental, rarely hardy in Ontario.",no,
-amelanchier_arborea,Downy serviceberry,native,Oval leaf with fine teeth along most of the edge; young leaves are fuzzy underneath.,no,
-amelanchier_canadensis,Canadian serviceberry,native,Oblong leaf with fine teeth; hairless when mature. Hard to tell from other serviceberries by the leaf alone.,first-pass,Native to Ontario per secondary sources only (no Ontario gov page found)
-amelanchier_laevis,Allegheny serviceberry,native,Oval leaf with fine sharp teeth; young leaves are bronze-purple and hairless.,no,
-asimina_triloba,Pawpaw,native,"Large drooping leaf, widest past the middle, smooth edges; smells like green pepper when crushed. Carolinian zone tree.",no,
-betula_alleghaniensis,Yellow birch,native,Oval double-toothed leaf; twigs smell of wintergreen; shiny golden peeling bark. A major hardwood of Ontario's mixed forests.,no,
-betula_jacqemontii,Himalayan birch,non-native,Oval double-toothed leaf; bright white bark. Himalayan ornamental.,no,
-betula_lenta,Cherry birch (sweet birch),native,Oval leaf with fine sharp teeth; twigs smell strongly of wintergreen; dark cherry-like bark. Endangered in Ontario; Canada's only known wild population is in the Niagara Region.,first-pass,ontario.ca species-at-risk page: Endangered
-betula_nigra,River birch,non-native,Diamond-shaped double-toothed leaf with a wedge-shaped base; shaggy salmon-coloured peeling bark. Native to the eastern US; planted in Ontario.,no,
-betula_populifolia,Grey birch,native,Triangular leaf with a long tapering tip and double teeth; flutters like a poplar leaf. Native only in easternmost Ontario but widely planted in the south.,first-pass,"ontario.ca ""What gray birch looks like"""
-broussonettia_papyrifera,Paper mulberry,non-native,"Fuzzy, sandpapery leaf that can be unlobed or deeply lobed on the same tree. East Asian.",no,
-carpinus_betulus,European hornbeam,non-native,Oval double-toothed leaf with deeply impressed parallel veins. European ornamental.,no,
-carpinus_caroliniana,Blue-beech (American hornbeam),native,Oval double-toothed leaf with straight parallel veins; smooth grey muscular-looking trunk.,no,
-carya_cordiformis,Bitternut hickory,native,Compound leaf with 7-11 slender leaflets; sulphur-yellow buds.,no,
-carya_glabra,Pignut hickory,native,Compound leaf with usually 5 hairless leaflets. Rare in Ontario: scattered pockets near Lakes Erie and Ontario.,first-pass,ontario.ca pignut hickory page; U of Guelph Arboretum
-carya_ovata,Shagbark hickory,native,"Compound leaf with usually 5 large leaflets, the top three biggest; bark peels in long shaggy strips.",no,
-carya_tomentosa,Mockernut hickory,native,"Compound leaf with 7-9 leaflets, fuzzy underneath and fragrant when crushed. Native to southern Ontario.",first-pass,USDA FS silvics (range to southern Ontario); rarity not confirmed so removed
-castanea_dentata,American chestnut,native,"Long narrow leaf with sharp, hooked, bristle-tipped teeth. Endangered in Ontario after chestnut blight.",first-pass,ontario.ca species-at-risk page: Endangered
-catalpa_bignonioides,Southern catalpa,non-native,"Large heart-shaped leaf in whorls of three, often with a short tip; smells unpleasant when crushed. Native to the southeastern US.",no,
-catalpa_speciosa,Northern catalpa,non-native,Large heart-shaped leaf in whorls of three with a longer tapering tip; almost identical to southern catalpa. Native to the central US; planted in Ontario.,no,
-cedrus_atlantica,Atlas cedar,non-native,Short blue-green needles in dense clusters on spur shoots. From North Africa.,no,
-cedrus_deodara,Deodar cedar,non-native,Longer soft needles (up to 5 cm) in clusters on spur shoots; drooping branch tips. Himalayan.,no,
-cedrus_libani,Cedar of Lebanon,non-native,Stiff dark green needles in clusters on spur shoots; flat-topped tiered branches.,no,
-celtis_occidentalis,Common hackberry,native,"Oval leaf with an uneven base, toothed edge and long tapering tip; warty bark.",no,
-celtis_tenuifolia,Dwarf hackberry,native,Small hackberry leaf with few or no teeth. Threatened in Ontario.,first-pass,ontario.ca species-at-risk page: Threatened
-cercidiphyllum_japonicum,Katsura tree,non-native,Small round heart-shaped leaf with rounded teeth; fallen leaves smell like burnt sugar. Japanese ornamental.,no,
-cercis_canadensis,Eastern redbud,native,Smooth-edged heart-shaped leaf; pink flowers on bare branches in spring. Known wild in Ontario only from an 1892 record on Pelee Island and considered extirpated; planted trees now spread into natural areas.,first-pass,Canadian Forest Service factsheet (probably native on Pelee Island); RBG lists it as extirpated
-chamaecyparis_pisifera,Sawara cypress,non-native,Flat sprays of scale-like leaves with white X-shaped marks underneath. Japanese ornamental.,no,
-chamaecyparis_thyoides,Atlantic white cedar,non-native,Fine irregular sprays of small blue-green scales. Native to US Atlantic coast swamps.,no,
-chionanthus_retusus,Chinese fringetree,non-native,"Glossy oval leaf with smooth edges, opposite; white fringe-like flowers. East Asian.",no,
-chionanthus_virginicus,White fringetree,non-native,Oval smooth-edged opposite leaf; fringe-like white flowers. Native to the southeastern US.,no,
-cladrastis_lutea,Yellowwood,non-native,Compound leaf with 7-11 alternate leaflets; smooth grey bark. Native to the southeastern US.,no,
-cornus_florida,Flowering dogwood,native,Oval opposite leaf whose veins curve to follow the edge; white flower bracts. Endangered in Ontario (Carolinian zone).,first-pass,ontario.ca species-at-risk page: Endangered
-cornus_kousa,Kousa dogwood,non-native,Opposite oval leaf with wavy edges and curving veins; pointed white bracts. East Asian ornamental.,no,
-cornus_mas,Cornelian cherry,non-native,Small opposite oval leaf with curving veins; yellow flowers very early in spring. European.,no,
-corylus_colurna,Turkish hazel,non-native,Broad heart-shaped leaf with coarse double teeth. Street tree from southeastern Europe.,no,
-crataegus_crus-galli,Cockspur hawthorn,native,"Glossy leaf widest near the tip, toothed only on the outer half; long sharp thorns.",no,
-crataegus_laevigata,English hawthorn,non-native,Small leaf with 3-5 shallow rounded lobes; thorny. European ornamental.,no,
-crataegus_phaenopyrum,Washington hawthorn,non-native,"Small triangular leaf with 3-5 sharp lobes, maple-like; slender thorns. Native to the southeastern US.",no,
-crataegus_pruinosa,Frosted hawthorn,native,Oval toothed leaf with shallow lobes; fruit has a waxy bloom.,first-pass,GRIN taxonomy lists southern Ontario as native range; Niagara collection record
-crataegus_viridis,Green hawthorn,non-native,Glossy oval leaf with fine teeth and shallow lobes near the tip. Native to the southeastern US.,no,
-cryptomeria_japonica,Japanese cedar,non-native,Awl-shaped needles that curve inward around the twig. Japanese.,no,
-diospyros_virginiana,Common persimmon,non-native,Glossy oval leaf with smooth edges; blocky alligator-skin bark. Native to the southeastern US.,no,
-eucommia_ulmoides,Hardy rubber tree,non-native,Glossy elm-like toothed leaf; torn leaves stretch thin latex threads. Chinese.,no,
-evodia_daniellii,Korean evodia (bee-bee tree),non-native,Opposite compound leaf with 7-11 glossy leaflets. East Asian ornamental.,no,
-fagus_grandifolia,American beech,native,Oval leaf with one straight vein ending in each tooth; smooth grey bark. Affected by beech bark disease and beech leaf disease.,no,
-ficus_carica,Common fig,non-native,Large rough leaf with 3-5 deep lobes. Mediterranean; not hardy outdoors in most of Ontario.,no,
-fraxinus_americana,White ash,native,Opposite compound leaf with 5-9 leaflets; whitish underside. Devastated by the emerald ash borer.,no,
-fraxinus_nigra,Black ash,native,Opposite compound leaf with 7-11 stalkless leaflets. Endangered in Ontario because of the emerald ash borer.,first-pass,ontario.ca species-at-risk page: Endangered (protections limited to EAB-affected areas since 2024)
-fraxinus_pennsylvanica,Green ash (red ash),native,"Opposite compound leaf with 5-9 leaflets, green on both sides. Devastated by the emerald ash borer.",no,
-ginkgo_biloba,Ginkgo,non-native,"Fan-shaped leaf with fine radiating veins, often notched in the middle. Chinese living fossil, common street tree.",no,
-gleditsia_triacanthos,Honey locust,native,Feathery compound or twice-compound leaf with small leaflets; wild trees have large branched thorns. Native to southwestern Ontario; thornless cultivars are common street trees.,no,
-gymnocladus_dioicus,Kentucky coffee-tree,native,Very large twice-compound leaf with oval leaflets. Threatened in Ontario; native only in the southwest.,first-pass,ontario.ca species-at-risk page: Threatened
-halesia_tetraptera,Carolina silverbell,non-native,Oval leaf with fine teeth and a pointed tip; white bell-shaped flowers. Native to the southeastern US.,no,
-ilex_opaca,American holly,non-native,Stiff evergreen leaf with spiny teeth. Native to the eastern US.,no,
-juglans_cinerea,Butternut,native,"Compound leaf with 11-17 leaflets, a terminal leaflet usually present; sticky hairs. Endangered in Ontario due to butternut canker.",first-pass,ontario.ca species-at-risk page: Endangered
-juglans_nigra,Black walnut,native,"Compound leaf with 15-23 leaflets, the terminal one often missing. Southern Ontario.",no,
-juniperus_virginiana,Eastern red cedar,native,Scale-like leaves on older shoots and sharp needles on young ones; blue berry-like cones.,no,
-koelreuteria_paniculata,Goldenrain tree,non-native,"Compound leaf with coarsely toothed, irregularly lobed leaflets; papery lantern-shaped pods. East Asian.",no,
-larix_decidua,European larch,non-native,"Soft needles in clusters on spur shoots, dropped in fall; larger cones than the native tamarack.",no,
-liquidambar_styraciflua,Sweetgum,non-native,Star-shaped leaf with 5-7 pointed lobes; spiky ball fruit. Native to the southeastern US.,no,
-liriodendron_tulipifera,Tulip tree,native,"Distinctive four-lobed leaf with a flat, notched tip. Carolinian zone of southern Ontario.",no,
-maclura_pomifera,Osage orange,non-native,Glossy oval leaf with a long tip; large green bumpy fruit; thorny. Native to the south-central US.,no,
-magnolia_acuminata,Cucumber tree,native,"Large oval leaf with smooth edges and a pointed tip. Ontario's only native magnolia; endangered, with fewer than 200 wild trees in Niagara and Norfolk County.",first-pass,ontario.ca species-at-risk page: Endangered
-magnolia_denudata,Yulan magnolia,non-native,Oval leaf widest near the tip; white flowers before the leaves. Chinese ornamental.,no,
-magnolia_grandiflora,Southern magnolia,non-native,"Large thick glossy evergreen leaf, often rusty underneath. Native to the southeastern US; not hardy in Ontario.",no,
-magnolia_macrophylla,Bigleaf magnolia,non-native,Huge leaf (up to 80 cm) with an ear-shaped base. Native to the southeastern US.,no,
-magnolia_soulangiana,Saucer magnolia,non-native,Oval leaf widest near the tip; large pink-and-white flowers. Hybrid ornamental.,no,
-magnolia_stellata,Star magnolia,non-native,Small narrow leaf widest near the tip; star-shaped white flowers. Japanese ornamental.,no,
-magnolia_tripetala,Umbrella magnolia,non-native,"Large leaf (to 50 cm) clustered at branch ends like an umbrella, tapering to the base. Native to the eastern US.",no,
-magnolia_virginiana,Sweetbay magnolia,non-native,Narrow oval leaf with a silvery-white underside. Native to the US Atlantic coast.,no,
-malus_angustifolia,Southern crabapple,non-native,Narrow oval leaf with shallow teeth. Native to the southeastern US.,no,
-malus_baccata,Siberian crabapple,non-native,Oval finely toothed leaf; small red or yellow fruit. Asian ornamental.,no,
-malus_coronaria,Sweet crabapple,native,Oval leaf with coarse teeth and sometimes small lobes. Southern Ontario.,no,
-malus_floribunda,Japanese flowering crabapple,non-native,Small oval toothed leaf; pink buds opening white. Ornamental.,no,
+abies_concolor,White fir,non-native,Blue-green needles with a slight citrus scent when crushed. Native to western North America.,first-pass,No matching VASCAN taxon found
+abies_nordmanniana,Nordmann fir,non-native,"Glossy dark green flat needles with two white bands underneath and a notched tip; from the Caucasus, grown as a Christmas tree.",first-pass,No matching VASCAN taxon found
+acer_campestre,Hedge maple,non-native,Small leaf with 3-5 rounded lobes and smooth edges; milky sap in the leaf stalk. European ornamental.,yes,
+acer_ginnala,Amur maple,invasive,Three-lobed leaf with an elongated middle lobe and double-toothed edges; red to orange autumn colour. Asian ornamental listed as invasive in the Upper Thames River watershed.,yes,
+acer_griseum,Paperbark maple,non-native,Compound leaf with 3 leaflets; known for peeling cinnamon-coloured bark. Chinese ornamental.,first-pass,No matching VASCAN taxon found
+acer_negundo,Manitoba maple (box elder),native,"Opposite compound leaves, usually with 3-5 toothed leaflets. VASCAN lists it as Ontario-native; the Ontario Invasive Plant Council describes its historical range as disputed and its behaviour as invasive.",yes,
+acer_palmatum,Japanese maple,non-native,Small leaf deeply cut into 5-9 pointed lobes like an open hand. Japanese ornamental.,first-pass,VASCAN: excluded; cultivated only
+acer_pensylvanicum,Striped maple,native,"Large three-lobed leaf with fine double teeth, shaped like a goose foot; green-and-white striped bark. Understory tree of northern forests.",yes,
+acer_platanoides,Norway maple,invasive,Broad five-lobed leaf with a few pointed teeth; milky sap oozes from a snapped leaf stalk (sugar maple's sap is clear).,yes,
+acer_pseudoplatanus,Sycamore maple,non-native,Large thick five-lobed leaf with coarse round teeth and a pale underside. European tree.,yes,
+acer_rubrum,Red maple,native,"Leaf with 3-5 toothed lobes, a pale underside and often a red stalk; the lower two lobes can be small.",yes,
+acer_saccharinum,Silver maple,native,Deeply cut five-lobed leaf with sharp teeth; silvery-white underside.,yes,
+acer_saccharum,Sugar maple,native,Five-lobed leaf with smooth U-shaped sinuses and few teeth; clear sap from a snapped leaf stalk.,yes,
+aesculus_flava,Yellow buckeye,non-native,"Palmately compound leaf with 5-7 pointed, toothed leaflets. Native to the eastern United States.",first-pass,No matching VASCAN taxon found
+aesculus_glabra,Ohio buckeye,native,"Palmately compound leaf with 5-7 leaflets; crushed foliage has an unpleasant smell. A rare native of extreme southwestern Ontario, also planted elsewhere.",yes,
+aesculus_hippocastamon,Horse chestnut,non-native,"Scientific spelling: Aesculus hippocastanum. Large palmately compound leaves with 5-7 broad leaflets. European ornamental, introduced in Ontario.",yes,
+aesculus_pavi,Red buckeye,non-native,"Scientific spelling: Aesculus pavia. Palmately compound leaves, usually with 5 leaflets; red tubular flowers. Native to the southeastern United States.",yes,
+ailanthus_altissima,Tree-of-heaven,invasive,"Long compound leaf with many leaflets; glandular teeth near each leaflet base, with the remaining edge mostly smooth. Crushed foliage smells unpleasant. Invasive in Ontario.",yes,
+albizia_julibrissin,Silk tree (mimosa),non-native,Feathery twice-compound leaves with tiny leaflets; pink fluffy flowers. Native to Asia and grown as an ornamental.,first-pass,No matching VASCAN taxon found
+amelanchier_arborea,Downy serviceberry,native,Oval leaf with fine teeth along most of the edge; young leaves are fuzzy underneath.,yes,
+amelanchier_canadensis,Canadian serviceberry,non-native,"Oblong, finely toothed leaves; young leaves are hairy and the undersides may retain hairs. VASCAN excludes Ontario reports as undocumented. Easily confused with other serviceberries.",first-pass,VASCAN: excluded; Ontario record not documented
+amelanchier_laevis,Allegheny serviceberry,native,"Oval, finely toothed leaves; new growth is bronze-purple and nearly hairless. Native to Ontario.",yes,
+asimina_triloba,Pawpaw,native,"Large drooping leaf, widest past the middle, smooth edges; smells like green pepper when crushed. Carolinian zone tree.",yes,
+betula_alleghaniensis,Yellow birch,native,Oval double-toothed leaf; twigs smell of wintergreen; shiny golden peeling bark. A major hardwood of Ontario's mixed forests.,yes,
+betula_jacqemontii,Himalayan birch,non-native,"Scientific spelling: Betula jacquemontii, also treated as Betula utilis subsp. jacquemontii. Double-toothed leaves and white peeling bark. Himalayan ornamental.",first-pass,No matching VASCAN taxon found
+betula_lenta,Cherry birch (sweet birch),native,Oval toothed leaves; crushed twigs smell of wintergreen. Native to the Niagara region and classified as endangered in Ontario.,yes,
+betula_nigra,River birch,non-native,Diamond-shaped double-toothed leaf with a wedge-shaped base; shaggy salmon-coloured peeling bark. Native to the eastern US; planted in Ontario.,first-pass,No matching VASCAN taxon found
+betula_populifolia,Grey birch,native,"Triangular, double-toothed leaves with a long tapering tip. Native in easternmost Ontario and widely planted farther south.",yes,
+broussonettia_papyrifera,Paper mulberry,non-native,"Fuzzy, sandpapery leaf that can be unlobed or deeply lobed on the same tree. East Asian.",first-pass,No matching VASCAN taxon found
+carpinus_betulus,European hornbeam,non-native,Oval double-toothed leaf with deeply impressed parallel veins. European ornamental.,first-pass,No matching VASCAN taxon found
+carpinus_caroliniana,Blue-beech (American hornbeam),native,Oval double-toothed leaf with straight parallel veins; smooth grey muscular-looking trunk.,yes,
+carya_cordiformis,Bitternut hickory,native,Compound leaf with 7-11 slender leaflets; sulphur-yellow buds.,yes,
+carya_glabra,Pignut hickory,native,Compound leaves with 5-7 pointed leaflets. Native in scattered parts of southern Ontario near lakes Erie and Ontario.,yes,
+carya_ovata,Shagbark hickory,native,"Compound leaves, usually with 5-7 leaflets and a large terminal leaflet; bark peels in long shaggy strips.",yes,
+carya_tomentosa,Mockernut hickory,non-native,Compound leaves with toothed leaflets and hairy undersides. VASCAN excludes Ontario reports as undocumented; not treated as Ontario-native here.,first-pass,VASCAN: excluded; Ontario record not documented
+castanea_dentata,American chestnut,native,"Long narrow leaf with sharp, hooked, bristle-tipped teeth. Endangered in Ontario after chestnut blight.",yes,
+catalpa_bignonioides,Southern catalpa,non-native,"Large heart-shaped leaves, opposite or in whorls of three; unpleasant smell when crushed. Native to the southeastern United States.",yes,
+catalpa_speciosa,Northern catalpa,non-native,"Large heart-shaped leaves with pointed tips, opposite or in whorls of three. Similar to southern catalpa. Native to the United States and introduced in Ontario.",yes,
+cedrus_atlantica,Atlas cedar,non-native,Short blue-green needles in dense clusters on spur shoots. From North Africa.,first-pass,No matching VASCAN taxon found
+cedrus_deodara,Deodar cedar,non-native,"Needles up to about 5 cm long, clustered on short shoots; drooping branch tips. Native to the western Himalayas.",first-pass,No matching VASCAN taxon found
+cedrus_libani,Cedar of Lebanon,non-native,Stiff dark green needles in clusters on spur shoots; flat-topped tiered branches.,first-pass,No matching VASCAN taxon found
+celtis_occidentalis,Common hackberry,native,"Oval leaf with an uneven base, toothed edge and long tapering tip; warty bark.",yes,
+celtis_tenuifolia,Dwarf hackberry,native,Small oval leaves with variable teeth and a rough surface. Native to Ontario and classified as threatened.,yes,
+cercidiphyllum_japonicum,Katsura tree,non-native,Small round heart-shaped leaf with rounded teeth; fallen leaves smell like burnt sugar. Japanese ornamental.,yes,
+cercis_canadensis,Eastern redbud,native,Heart-shaped leaves with smooth edges; pink spring flowers. VASCAN records it as historically native but extirpated in Ontario; it is also grown as an ornamental.,first-pass,VASCAN: extirpated in Ontario; historically native
+chamaecyparis_pisifera,Sawara cypress,non-native,"Small scale-like leaves in flattened sprays, green above with pale markings underneath. Native to Japan.",first-pass,No matching VASCAN taxon found
+chamaecyparis_thyoides,Atlantic white cedar,non-native,Fine irregular sprays of small blue-green scales. Native to US Atlantic coast swamps.,first-pass,No matching VASCAN taxon found
+chionanthus_retusus,Chinese fringetree,non-native,"Opposite glossy leaves, usually smooth-edged but sometimes toothed when young; white fringe-like flowers. Native to East Asia.",first-pass,No matching VASCAN taxon found
+chionanthus_virginicus,White fringetree,non-native,Oval smooth-edged opposite leaf; fringe-like white flowers. Native to the southeastern US.,first-pass,No matching VASCAN taxon found
+cladrastis_lutea,Yellowwood,non-native,Also known as Cladrastis kentukea. Compound leaves with 7-9 leaflets; smooth grey bark on young trees. A US-native ornamental introduced in Ontario.,yes,
+cornus_florida,Flowering dogwood,native,Oval opposite leaf whose veins curve to follow the edge; white flower bracts. Endangered in Ontario (Carolinian zone).,yes,
+cornus_kousa,Kousa dogwood,non-native,Opposite oval leaf with wavy edges and curving veins; pointed white bracts. East Asian ornamental.,first-pass,No matching VASCAN taxon found
+cornus_mas,Cornelian cherry,non-native,Small opposite oval leaf with curving veins; yellow flowers very early in spring. European.,first-pass,No matching VASCAN taxon found
+corylus_colurna,Turkish hazel,non-native,Broad heart-shaped leaf with coarse double teeth. Street tree from southeastern Europe.,first-pass,No matching VASCAN taxon found
+crataegus_crus-galli,Cockspur hawthorn,native,"Glossy, wedge-shaped leaves with toothed margins; long sharp thorns. Native to Ontario.",yes,
+crataegus_laevigata,English hawthorn,non-native,Small leaf with 3-5 shallow rounded lobes; thorny. European ornamental.,first-pass,VASCAN: Ontario occurrence doubtful
+crataegus_phaenopyrum,Washington hawthorn,non-native,"Small triangular leaf with 3-5 sharp lobes, maple-like; slender thorns. Native to the southeastern US.",yes,
+crataegus_pruinosa,Frosted hawthorn,native,Oval toothed leaf with shallow lobes; fruit has a waxy bloom.,yes,
+crataegus_viridis,Green hawthorn,non-native,Glossy oval leaf with fine teeth and shallow lobes near the tip. Native to the southeastern US.,first-pass,No matching VASCAN taxon found
+cryptomeria_japonica,Japanese cedar,non-native,Awl-shaped needles that curve inward around the twig. Japanese.,first-pass,No matching VASCAN taxon found
+diospyros_virginiana,Common persimmon,non-native,Glossy oval leaf with smooth edges; blocky alligator-skin bark. Native to the southeastern US.,first-pass,No matching VASCAN taxon found
+eucommia_ulmoides,Hardy rubber tree,non-native,Glossy elm-like toothed leaf; torn leaves stretch thin latex threads. Chinese.,first-pass,No matching VASCAN taxon found
+evodia_daniellii,Korean evodia (bee-bee tree),non-native,"Also known as Tetradium daniellii. Opposite compound leaves with 7-11 leaflets, darker above and paler beneath. East Asian ornamental.",first-pass,No matching VASCAN taxon found
+fagus_grandifolia,American beech,native,Oval leaf with one straight vein ending in each tooth; smooth grey bark. Affected by beech bark disease and beech leaf disease.,yes,
+ficus_carica,Common fig,non-native,Large rough leaves with 3-5 deep lobes. Native from the Mediterranean region to Central Asia; introduced in Ontario.,yes,
+fraxinus_americana,White ash,native,Opposite compound leaf with 5-9 leaflets; whitish underside. Devastated by the emerald ash borer.,yes,
+fraxinus_nigra,Black ash,native,Opposite compound leaves with 7-11 leaflets; the side leaflets are stalkless but the terminal leaflet is stalked. Endangered in Ontario; emerald ash borer is a major threat.,yes,
+fraxinus_pennsylvanica,Green ash (red ash),native,"Opposite compound leaves with 5-9 leaflets, green above and paler beneath; leaflet stalks are short. Threatened by emerald ash borer.",yes,
+ginkgo_biloba,Ginkgo,non-native,"Fan-shaped leaf with fine radiating veins, often notched in the middle. Chinese living fossil, common street tree.",first-pass,No matching VASCAN taxon found
+gleditsia_triacanthos,Honey locust,native,Feathery compound or twice-compound leaf with small leaflets; wild trees have large branched thorns. Native to southwestern Ontario; thornless cultivars are common street trees.,yes,
+gymnocladus_dioicus,Kentucky coffee-tree,native,"Very large twice-compound leaves with oval leaflets. Native to southwestern Ontario. Its threatened classification applies in Elgin, Essex, Lambton, Middlesex, Norfolk and Oxford counties and Chatham-Kent.",yes,
+halesia_tetraptera,Carolina silverbell,non-native,Oval leaf with fine teeth and a pointed tip; white bell-shaped flowers. Native to the southeastern US.,first-pass,No matching VASCAN taxon found
+ilex_opaca,American holly,non-native,Stiff evergreen leaf with spiny teeth. Native to the eastern US.,first-pass,VASCAN: Ontario distribution not reported
+juglans_cinerea,Butternut,native,"Compound leaf with 11-17 leaflets, a terminal leaflet usually present; sticky hairs. Endangered in Ontario due to butternut canker.",yes,
+juglans_nigra,Black walnut,native,"Compound leaves with 15-23 toothed leaflets. Native to Ontario; dark bark develops deep, intersecting ridges.",yes,
+juniperus_virginiana,Eastern red cedar,native,Scale-like leaves on older shoots and sharp needles on young ones; blue berry-like cones.,yes,
+koelreuteria_paniculata,Goldenrain tree,non-native,"Compound leaf with coarsely toothed, irregularly lobed leaflets; papery lantern-shaped pods. East Asian.",first-pass,No matching VASCAN taxon found
+larix_decidua,European larch,non-native,"Soft needles in clusters on short shoots, turning yellow and falling in autumn. Native to Europe and introduced in Ontario.",yes,
+liquidambar_styraciflua,Sweetgum,non-native,Star-shaped leaf with 5-7 pointed lobes; spiky ball fruit. Native to the southeastern US.,yes,
+liriodendron_tulipifera,Tulip tree,native,"Distinctive four-lobed leaf with a flat, notched tip. Carolinian zone of southern Ontario.",yes,
+maclura_pomifera,Osage orange,non-native,Glossy oval leaf with a long tip; large green bumpy fruit; thorny. Native to the south-central US.,yes,
+magnolia_acuminata,Cucumber tree,native,Large oval leaves with smooth margins and pointed tips. Native to Ontario and classified as endangered.,yes,
+magnolia_denudata,Yulan magnolia,non-native,Oval leaf widest near the tip; white flowers before the leaves. Chinese ornamental.,first-pass,No matching VASCAN taxon found
+magnolia_grandiflora,Southern magnolia,non-native,"Large, leathery, glossy evergreen leaves, often with rusty-brown hairs beneath. Native to the southeastern United States.",first-pass,No matching VASCAN taxon found
+magnolia_macrophylla,Bigleaf magnolia,non-native,Very large leaves with a heart-shaped or lobed base and pale undersides. Native to the southeastern United States.,first-pass,No matching VASCAN taxon found
+magnolia_soulangiana,Saucer magnolia,non-native,Scientific spelling: Magnolia x soulangeana. Broad leaves widest toward the tip; large pink-and-white flowers. A cultivated hybrid of Asian magnolias.,first-pass,VASCAN: excluded; cultivated only
+magnolia_stellata,Star magnolia,non-native,Small narrow leaf widest near the tip; star-shaped white flowers. Japanese ornamental.,first-pass,No matching VASCAN taxon found
+magnolia_tripetala,Umbrella magnolia,non-native,Large leaves clustered near branch tips like an umbrella. Native to the eastern United States.,first-pass,No matching VASCAN taxon found
+magnolia_virginiana,Sweetbay magnolia,non-native,Narrow oval leaf with a silvery-white underside. Native to the US Atlantic coast.,first-pass,No matching VASCAN taxon found
+malus_angustifolia,Southern crabapple,non-native,Narrow oval leaf with shallow teeth. Native to the southeastern US.,first-pass,No matching VASCAN taxon found
+malus_baccata,Siberian crabapple,non-native,Oval finely toothed leaf; small red or yellow fruit. Asian ornamental.,yes,
+malus_coronaria,Sweet crabapple,native,Oval leaf with coarse teeth and sometimes small lobes. Southern Ontario.,yes,
+malus_floribunda,Japanese flowering crabapple,non-native,"Oval toothed leaves; pink buds open to pale pink or white flowers. Usually treated as Malus x floribunda, a cultivated hybrid introduced from Japan.",first-pass,No matching VASCAN taxon found
 malus_hupehensis,Tea crabapple,non-native,Oval finely toothed leaf with a long tip. Chinese ornamental.,no,
 malus_pumila,Apple,non-native,"Oval toothed leaf, fuzzy underneath. European/Asian; naturalized in Ontario from old orchards.",no,
 metasequoia_glyptostroboides,Dawn redwood,non-native,"Soft flat needles in opposite pairs, shed in fall with the twig. Chinese living fossil.",no,
