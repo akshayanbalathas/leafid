@@ -27,7 +27,8 @@ copy `MyDrive/leafid/reports/<run>/` to `reports/<run>/` in a PR, and add the ro
 
 - [ ] Spot-check the 24 `first-pass` rows in `assets/species_info.csv` (source in `to_check`); start with
       `amelanchier_canadensis` and `crataegus_pruinosa`: Akshayan, branch `species-info-verify`
-- [ ] Skim the other 161 `verified = no` rows against VASCAN / Ontario Species at Risk list: Akshayan
+- [ ] Skim the other 161 `verified = no` rows against VASCAN / Ontario Species at Risk list: Akshayan works up
+      from the end of the list, Allan from the top if he joins (send edited rows back as CSV to merge)
 - [ ] Later: Ontario proposed replacing the Endangered Species Act and its species list (2025). Re-check the
       at-risk wording if the new list takes effect before submission
 - See [`assets/README.md`](assets/README.md) for how to verify a row.

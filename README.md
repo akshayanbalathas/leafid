@@ -1,6 +1,6 @@
 # 🍁 LeafID: Tree Species Identification with Transfer Learning
 
-> CSCI 4052U Machine Learning II, Final Project · 104 · Team: Tree Species Identification with Transfer Learning
+> CSCI 4052U Machine Learning II, Final Project · **Project ID: 104** · Team: Akshayan, Allan, Amaan
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akshayanbalathas/leafid/blob/main/notebooks/LeafID_Colab.ipynb)
 
@@ -137,16 +137,18 @@ whole image + text model.
 - `resnet50_labonly`: same schedule as `resnet50_full` (3 frozen + 12 unfrozen epochs) but trained on lab photos
   only (3 frozen at ~144 s, 12 unfrozen at ~155 s), best at epoch 15. It matches the full model on lab photos (97.0%
   vs 96.9%) but drops to 15.3% on field photos, an 81.7-point gap, and field validation accuracy stays at 15–16%
-  from epoch 7 on. Lab photos are pressed leaves on plain
-  backgrounds, so the model never learns to cope with clutter and lighting: training on field photos, not
-  pretraining alone, is what closes the lab → field gap.
+  from epoch 7 on. Lab photos are clean, evenly lit scans of pressed leaves, so the model never learns to cope
+  with the uneven lighting, colour casts and blur of field photos: training on field photos, not pretraining
+  alone, is what closes the lab → field gap.
 - **Transfer learning wins by 25 points over the baseline CNN on field photos**, in half the epochs. The pretrained model also closes
   the lab → field gap (lab 96.9% vs field 97.1%), while the baseline CNN loses 9.5 points on real photos. Caveat:
   the four species that lost all their field photos (below) are absent from the field test set.
-- **Pretraining, not size, explains most of the gap.** `res_cnn` has the same layout as ResNet-18 and half of
-  ResNet-50's parameters (11.3M vs 23.9M). Trained from scratch it reaches 84.4% on field photos, against 97.1%
-  for the fine-tuned ResNet-50. Growing the scratch CNNs from 1.0M to ~10M parameters gains 12–14 points;
-  starting from ImageNet weights adds another 11–13. Bigger scratch models also shrink the lab → field gap
+- **Pretraining plus fine-tuning, not size, explains most of the gap.** `res_cnn` has the same layout as
+  ResNet-18 and half of ResNet-50's parameters (11.3M vs 23.9M). Trained from scratch it reaches 84.4% on field
+  photos, against 97.1% for the fine-tuned ResNet-50. Growing the scratch CNNs from 1.0M to ~10M parameters gains
+  12–14 points; starting from ImageNet weights and fine-tuning adds another 11–13. Pretraining alone is not
+  enough: with the backbone frozen (`resnet50_probe`), the same ImageNet features reach only 60.5%, below every
+  scratch CNN. Generic ImageNet features become leaf features only once the backbone is fine-tuned. Bigger scratch models also shrink the lab → field gap
   (9.5 points for `simple_cnn`, 6.5–6.8 for the larger two) but don't close it. Residual connections don't help
   at this depth: the plain `enhanced_cnn` slightly beats `res_cnn` (86.2% vs 84.4%), since skip connections pay off
   in much deeper networks. A fully controlled test of pretraining would be `resnet50_scratch` (same architecture,
