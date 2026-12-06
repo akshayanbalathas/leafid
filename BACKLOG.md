@@ -43,7 +43,8 @@ copy `MyDrive/leafid/reports/<run>/` to `reports/<run>/` in a PR, and add the ro
 
 - [x] Section 1, problem formulation (15% of the grade): drafted, needs a team read-through
 - [ ] Screenshots of the app (section 7)
-- [ ] Figures: validation curves (section 6 plot) and a confusion matrix
+- [x] Figures: validation curves (section 6 plot) and a confusion matrix: Amaan, in
+      [`reports/figures/`](reports/figures/) and README section 3
 - [ ] Add the pine → chokecherry Grad-CAM screenshot (`screenshot.png`, untracked in the project root) to
       `reports/figures/` and the duplicates finding
 - [x] Describe how each model's weights were obtained, incl. Qwen2.5's training data (README section 2)

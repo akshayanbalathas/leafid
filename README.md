@@ -193,7 +193,23 @@ v2 test set: 3,221 lab / 1,056 field images. Side effect: `pinus_virginiana`, `q
 `prunus_subhirtella` and `magnolia_tripetala` lose **all** their field photos (every one was a conflicting copy),
 so they are learned from lab photos only and have no field test score (`ulmus_procera` never had field photos).
 
-TODO: training-curve and confusion-matrix figures.
+### Figures
+
+![Validation accuracy on field photos per epoch, all trained runs](reports/figures/val_curves_field.png)
+
+Field validation accuracy per epoch for every trained run. The scratch CNNs start near chance and are still
+climbing after 30 epochs. `resnet50_full` tracks the frozen probe for its first 3 epochs, then jumps from ~50% to
+~85% in the epoch after the backbone unfreezes and levels off near 97%. With the backbone frozen for all 10
+epochs, `resnet50_probe` levels off around 60%. `resnet50_labonly` never sees a field photo in training and stays
+at 15–16%. (Labels show the last epoch's validation score; the table above reports the held-out test set.)
+
+![Field confusion matrices for simple_cnn, resnet50_full and resnet50_labonly](reports/figures/confusion_field_compare.png)
+
+Field confusion matrices (log counts; rows are true species, columns predicted). A perfect model is a single bright
+diagonal. `resnet50_full` is nearly that; `simple_cnn` has the same diagonal with scattered errors. The lab-only
+model has almost no diagonal: a bright column at `syringa_reticulata` (Japanese tree lilac) shows it using one
+species as a catch-all for field photos, and a block around the pines shows it confusing conifers with each other.
+Regenerate both figures with `python reports/figures/make_figures.py` from the repo root.
 
 ## 4. Application pipeline
 
