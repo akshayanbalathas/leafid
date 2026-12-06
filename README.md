@@ -1,6 +1,6 @@
 # 🍁 LeafID: Tree Species Identification with Transfer Learning
 
-> CSCI 4052U Machine Learning II, Final Project · *Project ID: TODO (from TA)* · *Team: TODO*
+> CSCI 4052U Machine Learning II, Final Project · 104 · Team: Tree Species Identification with Transfer Learning
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akshayanbalathas/leafid/blob/main/notebooks/LeafID_Colab.ipynb)
 
