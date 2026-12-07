@@ -14,13 +14,10 @@ The LLM only rewords these; it is told never to contradict them, so **they must 
 | `verified` | `no` · `first-pass` · `yes` (see below) |
 | `to_check` | for `first-pass` rows: the source used, or what still needs confirming |
 
-> **⚠️ Side note: verification is not finished (as of Nov 23, 2026).**
-> All 185 rows were drafted from general knowledge. The 24 least certain rows had a first pass against
-> sources (Ontario species-at-risk pages, conservation-authority invasive lists, Ontario tree pages):
-> `verified = first-pass`, with the source in `to_check`. **The other 161 rows are `verified = no`.**
-> Akshayan will spot-check the 24 sources and skim the 161 on a separate branch (`species-info-verify`)
-> before the demo. Weakest first-pass sources: `amelanchier_canadensis` and `crataegus_pruinosa`
-> (no Ontario government page found). Tracked in [`BACKLOG.md`](../BACKLOG.md).
+> **⚠️ Verification is not finished (as of Dec 6, 2026).**
+> All 185 rows were drafted from general knowledge, then checked against sources (VASCAN, Ontario
+> species-at-risk pages, conservation-authority invasive lists): **51 rows `yes`**, 51 `first-pass` (source
+> in `to_check`) and 83 still `no`. Rows 1–93 were reviewed by Allan; rows 94–185 are not finished.
 
 **How to verify a row:** look the Latin name up on [VASCAN](https://data.canadensys.net/vascan) (Ontario =
 native / introduced), the Ontario Invasive Plant Council (invasive?) and Ontario's Species at Risk list
