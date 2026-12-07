@@ -16,8 +16,8 @@ The LLM only rewords these; it is told never to contradict them, so **they must 
 
 > **⚠️ Verification is not finished (as of Dec 6, 2026).**
 > All 185 rows were drafted from general knowledge, then checked against sources (VASCAN, Ontario
-> species-at-risk pages, conservation-authority invasive lists): **51 rows `yes`**, 51 `first-pass` (source
-> in `to_check`) and 83 still `no`. Rows 1–93 were reviewed by Allan; rows 94–185 are not finished.
+> species-at-risk pages, conservation-authority invasive lists): **76 rows `yes`**, 44 `first-pass` (source
+> in `to_check`) and 65 still `no`. Rows 1–93 were reviewed by Allan; rows 94–185 by Akshayan (in progress).
 
 **How to verify a row:** look the Latin name up on [VASCAN](https://data.canadensys.net/vascan) (Ontario =
 native / introduced), the Ontario Invasive Plant Council (invasive?) and Ontario's Species at Risk list
