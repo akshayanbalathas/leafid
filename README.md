@@ -7,7 +7,6 @@
 Upload a photo of a leaf; LeafID identifies the tree species (185 species), shows a Grad-CAM heatmap of
 where the model looked, and writes a species card with look-alikes and Ontario native/invasive status.
 
-**Demo video:** TODO · **Slides:** TODO
 
 ---
 
