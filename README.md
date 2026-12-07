@@ -1,12 +1,14 @@
 # 🍁 LeafID: Tree Species Identification with Transfer Learning
 
-> CSCI 4052U Machine Learning II, Final Project · **Project ID: 104** · Team: Akshayan, Allan, Amaan
+> CSCI 4052U Machine Learning II, Final Project · **Project ID: 104** · Team: Akshayan Balathas, Allan Sangle, Amaan Ahmed
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akshayanbalathas/leafid/blob/main/notebooks/LeafID_Colab.ipynb)
 
 Upload a photo of a leaf; LeafID identifies the tree species (185 species), shows a Grad-CAM heatmap of
 where the model looked, and writes a species card with look-alikes and Ontario native/invasive status.
 
+**🎥 Demo video:** [youtube.com/watch?v=f_dD0-6INwg](https://www.youtube.com/watch?v=f_dD0-6INwg) ·
+**📊 Slides:** [`docs/slides.pdf`](docs/slides.pdf)
 
 ---
 
