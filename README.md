@@ -152,7 +152,7 @@ whole image + text model.
   (9.5 points for `simple_cnn`, 6.5–6.8 for the larger two) but don't close it. Residual connections don't help
   at this depth: the plain `enhanced_cnn` slightly beats `res_cnn` (86.2% vs 84.4%), since skip connections pay off
   in much deeper networks. A fully controlled test of pretraining would be `resnet50_scratch` (same architecture,
-  random weights), which is optional in `BACKLOG.md`.
+  random weights), left as future work.
 - **Remaining ResNet-50 errors are botanically reasonable:** at most 2 test photos per pair, e.g. northern vs
   southern catalpa, two serviceberries (`amelanchier`), two hickories (`carya`), two crabapples (`malus`).
   For its most-confused pair (below, from `python -m leafid.explain --run resnet50_full`) the model gets 9 of 11
@@ -310,8 +310,7 @@ results stop being comparable. (It was regenerated once, as v2, to remove duplic
 | Nov 28 – 30 | Remaining runs evaluated · app session (cards, edge cases, screenshots, own Ontario photos) · `species_info.csv` verified · **feature freeze Mon Nov 30** |
 | Dec 1 – 3 | Figures + README polish · slides (PDF) · ≤10-min video showing the app **and** the repo · submit |
 
-**Open TODOs:** see [`BACKLOG.md`](BACKLOG.md) (experiments, species data, app, write-up, slides, video).
-Note: `assets/species_info.csv` is only partly verified; see [`assets/README.md`](assets/README.md).
+**Species data:** `assets/species_info.csv` is only partly verified; see [`assets/README.md`](assets/README.md).
 
 ## References
 
