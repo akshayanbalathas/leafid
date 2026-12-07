@@ -18,7 +18,7 @@ copy `MyDrive/leafid/reports/<run>/` to `reports/<run>/` in a PR, and add the ro
 - [x] `res_cnn`: Allan, results in [`reports/res_cnn/`](reports/res_cnn/)
 - [x] `resnet50_probe`: Amaan, results in [`reports/resnet50_probe/`](reports/resnet50_probe/)
 - [x] `resnet50_labonly`: Amaan, results in [`reports/resnet50_labonly/`](reports/resnet50_labonly/)
-- [ ] Own Ontario leaf photos through the app (last row of the results table; note species, confidence, right or
+- [x] Own Ontario leaf photos through the app (last row of the results table; note species, confidence, right or
       wrong): Akshayan
 - [ ] Optional: `resnet50_scratch` (same architecture, random weights) isolates the effect of pretraining; the
       model exists in `models.py` but has no notebook cell yet
@@ -43,7 +43,7 @@ copy `MyDrive/leafid/reports/<run>/` to `reports/<run>/` in a PR, and add the ro
 ## README / write-up (Dec 1 – 3)
 
 - [x] Section 1, problem formulation (15% of the grade): drafted, needs a team read-through
-- [ ] Screenshots of the app (section 7)
+- [x] Screenshots of the app (section 7): from the Dec 6 app session
 - [x] Figures: validation curves (section 6 plot) and a confusion matrix: Amaan, in
       [`reports/figures/`](reports/figures/) and README section 3
 - [ ] Add the pine → chokecherry Grad-CAM screenshot (`screenshot.png`, untracked in the project root) to
