@@ -108,7 +108,7 @@ pressed specimen never cross splits). Test accuracy is reported separately for l
 | `resnet50_probe` | pretrained features, head only | 23.9M (0.4M trained) | 72.1% | 60.5% | 89.2% |
 | `resnet50_full` | full two-stage fine-tune | 23.9M | **96.9%** | **97.1%** | **99.7%** |
 | `resnet50_labonly` | trained on lab only → domain shift | 23.9M | 97.0% | 15.3% | 34.8% |
-| own Ontario photos | real-world check | | | | |
+| own photos | `enhanced_cnn` on 3 phone photos on natural backgrounds (basswood, sugar maple, silver maple) | 9.5M | | 1 / 3 | |
 
 All numbers are on the held-out **test** split of split v2 (3,221 lab / 1,056 field images, duplicates removed,
 see below), using each run's best epoch by field validation accuracy. Times are on a free Colab T4.
@@ -278,7 +278,19 @@ src/leafid/
 
 ## 7. Screenshots
 
-TODO
+The Gradio app running `resnet50_full` on a Colab T4. The four leaves are held-out LeafSnap field test photos the
+model never trained on, plus two inputs that test the app's safety behaviour.
+
+| | |
+|---|---|
+| ![Sugar maple identified at 37% with Grad-CAM and a "Native to Ontario" card](reports/figures/app/app_sugar_maple.png) | ![Norway maple identified at 81% and flagged invasive](reports/figures/app/app_norway_maple_invasive.png) |
+| **Sugar maple** → *Acer saccharum* (37%), native. Top-3 list, Grad-CAM heatmap and species card. | **Norway maple** → *Acer platanoides* (81%), **⚠️ invasive**. The app's core use case: it separates the invasive look-alike from the native sugar maple. |
+| ![A sock is refused: "That doesn't look like a leaf"](reports/figures/app/app_not_a_leaf.png) | ![A blurred leaf gives "Not confident" and only guesses](reports/figures/app/app_low_confidence.png) |
+| **Not a leaf** → refused by the CLIP gate before the classifier runs. | **Blurred sugar maple** → top probability 13% (< 30%), so the app shows guesses instead of a card. |
+
+Also tested, not shown: tree-of-heaven → *Ailanthus altissima* (52%), ⚠️ invasive. All four test leaves were
+identified correctly. On three phone photos taken on natural backgrounds, `enhanced_cnn` got 1 of 3 right
+(results table): LeafSnap's photos are leaves on plain paper, so busy backgrounds are the app's main limitation.
 
 ## 8. Team workflow and timeline
 
